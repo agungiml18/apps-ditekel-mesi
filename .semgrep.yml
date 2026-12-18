@@ -29,4 +29,4 @@ rules:
           - pattern: console.$M(..., $X, ...)
       - metavariable-regex:
           metavariable: $X
-          regex: (?i).*(secret|token|otp|code).*
+          regex: (?i)^(code|.*(secret|token|otp|sim_code).*)$
