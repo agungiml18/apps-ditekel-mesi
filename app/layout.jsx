@@ -1,8 +1,8 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'DealerTrack – Kelompok 2',
-  description: 'Pemesanan dealer & pelacakan pengiriman (latihan Secure SDLC, data fiktif)',
+  title: 'Ditekel Mesi – Kelompok 2',
+  description: 'Ditekel Mesi: pemesanan dealer & pelacakan pengiriman (latihan Secure SDLC, data fiktif)',
   robots: { index: false, follow: false }
 };
 

@@ -45,21 +45,21 @@ export default function Cart({ products, defaultAddr }) {
   const serverErr = state?.error;
 
   return (
-    <div className="grid2">
+    <div className="cartgrid">
       <div className="card scroll" style={{ padding: 12 }}>
-        <table className="stack">
+        <table className="stack ptable">
           <thead><tr><th>Produk</th><th className="num">Harga</th><th className="num">Stok</th><th>Qty</th></tr></thead>
           <tbody>
             {products.length === 0 && <tr><td colSpan={4} className="empty">Produk tidak ditemukan.</td></tr>}
             {products.map((p) => (
               <tr key={p.id}>
-                <td><b>{p.nama}</b><br /><span className="mute small">{p.sku} · {p.satuan}</span></td>
+                <td><b>{p.nama}</b><br /><span className="mute small sku">{p.sku} · {p.satuan}</span></td>
                 <td className="num">{rp(p.harga)}</td>
                 <td className="num">{p.stok > 0 ? p.stok : <span className="chip" style={{ color: 'var(--bad)' }}>Stok habis</span>}</td>
                 <td>
                   <div className="bar" style={{ flexWrap: 'nowrap' }}>
                     <input type="number" min={1} max={1000} step={1} value={qty[p.id] ?? 1} disabled={p.stok < 1}
-                      onChange={(e) => setQty({ ...qty, [p.id]: e.target.value })} style={{ width: 84 }} aria-label={`Qty ${p.nama}`} />
+                      onChange={(e) => setQty({ ...qty, [p.id]: e.target.value })} style={{ width: 76 }} aria-label={`Qty ${p.nama}`} />
                     <button className="btn sm" type="button" disabled={p.stok < 1} onClick={() => add(p)}>Tambah</button>
                   </div>
                 </td>

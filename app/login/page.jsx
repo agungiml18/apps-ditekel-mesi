@@ -7,7 +7,7 @@ import { getMe, HOME, LOGIN_COOKIE, simEnabled } from '@/lib/session';
 import { requestOtpAction, verifyOtpAction, resendOtpAction, changeNumberAction } from '@/app/actions';
 
 export const dynamic = 'force-dynamic';
-export const metadata = { title: 'Masuk – DealerTrack' };
+export const metadata = { title: 'Masuk – Ditekel Mesi' };
 
 // Akun demo fiktif dari seed data (Dokumen Kebutuhan bagian 8.3). Hanya ditampilkan di mode simulasi.
 const DEMO = [
@@ -20,7 +20,7 @@ const DEMO = [
 const Hero = () => (
   <section className="hero">
     <h1>Pesan, proses, kirim — semua tercatat</h1>
-    <p>Aplikasi pemesanan dealer dan pelacakan pengiriman Kelompok 2. Semua data di aplikasi ini fiktif untuk latihan Secure SDLC.</p>
+    <p><b>Ditekel Mesi</b> — aplikasi pemesanan dealer dan pelacakan pengiriman Kelompok 2. Semua data di aplikasi ini fiktif untuk latihan Secure SDLC.</p>
     <svg viewBox="0 0 520 220" role="img" aria-label="Alur order dari dealer, admin, gudang, sampai diterima">
       <rect x="0" y="150" width="520" height="40" rx="20" fill="#0f3a4d" />
       <path d="M30 170H490" stroke="#3d6e82" strokeWidth="3" strokeDasharray="14 12" />

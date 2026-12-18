@@ -2,7 +2,7 @@
   "name": "dealertrack-kelompok2",
   "version": "1.0.0",
   "private": true,
-  "description": "DealerTrack – aplikasi pemesanan dealer & pelacakan pengiriman (latihan Secure SDLC Kelompok 2)",
+  "description": "Ditekel Mesi – aplikasi pemesanan dealer & pelacakan pengiriman (latihan Secure SDLC Kelompok 2)",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

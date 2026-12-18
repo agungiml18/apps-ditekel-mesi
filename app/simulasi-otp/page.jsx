@@ -5,7 +5,7 @@ import Countdown from '@/components/Countdown';
 import { SIM_COOKIE, simEnabled } from '@/lib/session';
 
 export const dynamic = 'force-dynamic';
-export const metadata = { title: 'Panel Simulasi OTP – DealerTrack' };
+export const metadata = { title: 'Panel Simulasi OTP – Ditekel Mesi' };
 
 // Pengganti SMS. Hanya ada bila APP_ENV=development DAN OTP_SIMULATION=true; selain itu 404 (SR-AU-08).
 // OTP dibaca dari cookie httpOnly milik browser peminta saja, bukan dari daftar semua OTP (SR-AU-09).

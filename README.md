@@ -1,4 +1,4 @@
-# DealerTrack – Pemesanan Dealer & Pelacakan Pengiriman
+# Ditekel Mesi – Pemesanan Dealer & Pelacakan Pengiriman
 
 Aplikasi latihan **Secure SDLC & Secure Coding – Kelompok 2**. Dealer memesan produk simulasi, Admin Penjualan mengonfirmasi atau menolak, Petugas Gudang mengemas, mengirim dengan nomor resi, dan menandai diterima. Dealer melacak status & history order miliknya.
 
